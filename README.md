@@ -16,7 +16,7 @@ I'm a **Full-Stack developer** currently pursuing my **B.Tech** in CSE, based in
 
 I'm currently looking for **internships and entry-level opportunities** where I can contribute, learn, and grow as a developer.
 
-- 🎓 **Education :** B.Tech 
+- 🎓 **Education :** B.Tech in CSE
 - 🌱 **Currently strengthening :** MongoDB, NodeJS, Express, React, JavaScript, java and Python
 - 🎯 **Looking for :** Internships & Entry-Level Opportunities
 - 💬 **Ask me about :** HTML/CSS/JS/React/NodeJS/Express/MONGODB, Java or Python fundamentals
