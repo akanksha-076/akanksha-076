@@ -10,7 +10,7 @@
 
 <br>
 
-## 📌 About Me
+## 📌 About Me 
 
 I'm a **Full-Stack developer** currently pursuing my **B.Tech** in CSE, based in **India 🇮🇳**. I enjoy building clean, functional interfaces and am steadily strengthening my backend and database fundamentals with Python , Java and MySQL.
 
