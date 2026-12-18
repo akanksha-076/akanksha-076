@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Akanksha Kumari 👋
+# Hi, I'm Akanksha Kumari 👋 
 
 ### Aspiring Full Stack Developer & Python Enthusiast 
 
